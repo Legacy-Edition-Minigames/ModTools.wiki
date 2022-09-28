@@ -24,4 +24,4 @@ Important notes:
 * **You must create at least 8 Central Spawns and 8 Random Spawns! The map will not be able to load properly otherwise**
 * **When removing chests, make sure you use this tool! Breaking the chest normally will not remove its marker!**
 
-You're started with the basics of building a battle map! For what to do after your map is built, buy a time machine because that part doesnt exist yet
+You're started with the basics of building a battle map! For what to do after your map is built, [Create a mod repo](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Creating-your-mod's-repository)
