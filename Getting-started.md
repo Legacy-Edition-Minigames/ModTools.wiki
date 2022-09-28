@@ -1,0 +1,27 @@
+This guide will help you get started with a basic map
+
+Please install the ModTools datapack to your world you'd like to turn into a battle map, you can find the pack at the [Releases Page](https://github.com/DBTDerpbox/LEB-ModTools/releases)
+
+(How to guide on installing datapacks here)
+
+**Before proceeding, MAKE SURE YOU ARE ON 1.18.2!! 1.17 or 1.19 will not work for this!**
+
+***
+
+After installing the datapack, you should be automatically given some items that can be used for placing objects such as spawns
+* *If you do not receive these items, type `/function leb-builder:give`*
+
+To place objects, use your Place Block button like normal, as if they are blocks
+
+Each object has particles to indicate what it is, check the color of the item name to match the particle colors
+* *If you do not see the particles, make sure you have them enabled in your Video Settings*
+
+To remove an object, use the `Remove` tool in your inventory, right click the block the object you want to remove is on
+
+***
+
+Important notes:
+* **You must create at least 8 Central Spawns and 8 Random Spawns! The map will not be able to load properly otherwise**
+* **When removing chests, make sure you use this tool! Breaking the chest normally will not remove its marker!**
+
+You're started with the basics of building a battle map! For what to after your map is built, buy a time machine because that part doesnt exist yet
