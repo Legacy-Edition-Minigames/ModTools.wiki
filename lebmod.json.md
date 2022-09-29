@@ -13,7 +13,7 @@ Every possible option in lebmod.json and what it can do
 
 `type` The type of mod the mod is, currently this can only be set to `map`
 
-`pack` The resource pack to use, default is `vanilla` the the [Pack List](https://example.com) for a full list of packs
+`pack` The resource pack to use, default is `vanilla` the the [Pack List](https://github.com/DBTDerpbox/LEB-ModTools/wiki/List-of-built-in-resource-packs) for a full list of packs
 
 [Battle map only] `hassmall` If the map has a Small variant or not in its files
 
