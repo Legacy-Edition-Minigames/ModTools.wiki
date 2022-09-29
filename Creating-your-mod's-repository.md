@@ -26,4 +26,4 @@ Make sure that you copy the center coordinates of your map into the `centercoord
 
 ***
 
-Next, you'll want to move onto compiling
+Next, you'll want to move onto [compiling](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Compiling)
