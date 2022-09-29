@@ -16,7 +16,7 @@ Open `lebmod.json` with your favorite text editor
 
 This file serves as your mod's settings file
 * *This guide does not cover everything about this file, just the things required to get your mod working*
-* *You can view full documentation of `lebmod.json` at this [nonexistent page](example.com)*
+* *You can view full documentation of `lebmod.json` at [this page](https://github.com/DBTDerpbox/LEB-ModTools/wiki/lebmod.json)*
 
 Set your mod's name, description, and authors
 * *Authors is listed as the mod's credits in-game, so make sure to list everyone who worked on the mod!*
