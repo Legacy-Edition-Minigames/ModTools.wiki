@@ -9,7 +9,7 @@ Every possible option in lebmod.json and what it can do
 
 `authors` List of credits for the mod, shown in the map voting menu and host options
 
-`version` Version of your mod any string is accepted so any versioning system you want works
+`version` Version of your mod, any string is accepted so any versioning system you want works
 
 `type` The type of mod the mod is, currently this can only be set to `map`
 
