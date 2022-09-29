@@ -9,7 +9,7 @@ Please install the ModTools datapack to your world you'd like to turn into a bat
 ***
 
 After installing the datapack, you should be automatically given some items that can be used for placing objects such as spawns
-* *If you do not receive these items, type `/function leb-builder:give`*
+* *If you do not receive these items, type `/function modtools:give/run`*
 
 To place objects, use your Place Block button like normal, as if they are blocks
 
