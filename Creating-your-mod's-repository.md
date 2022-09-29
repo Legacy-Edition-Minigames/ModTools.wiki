@@ -6,7 +6,7 @@ In Minecraft Save & Exit the world, and locate your world's folder
 * *You can find the world's folder by going to `Singleplayer` -> `Edit` -> `Open world folder`*
 
 Copy your world's contents to `src/world/type`
-* *Remove the contents of the Mod Template before copying*
+* *Remove the contents of the Mod Template large world before copying*
 * *Replace `type` with the map type world world was made for, if your map has only one type, use large*
 
 ***
