@@ -1,3 +1,16 @@
 Welcome to the LEB-ModTools wiki!
 
-Very WIP, this will serve as a page to find guides later
+***
+
+[Getting Started](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Getting-started) (Recommended for beginners)
+* [Getting Started](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Getting-started)
+* [Creating your mod's repository](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Creating-your-mod's-repository)
+* [Compiling](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Compiling)
+
+
+***
+Helpful resources
+
+[lebmod.json Documentation](https://github.com/DBTDerpbox/LEB-ModTools/wiki/lebmod.json)
+
+[List of built-in resource packs](https://github.com/DBTDerpbox/LEB-ModTools/wiki/List-of-built-in-resource-packs)
