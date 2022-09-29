@@ -29,4 +29,4 @@ Every possible option in lebmod.json and what it can do
 
 [Battle map only] `centercoords_largeplus` The center of the map in the Large+ variant, coordinates are listed in the `X Y Z` format. This is only required if `haslargeplus` is set to `true`
 
-[Battle map only] `centercoords_remastered` The center of the map in the Remastered variant, coordinates are listed in the `X Y Z` format. This is only required if `hasreastered` is set to `true`
+[Battle map only] `centercoords_remastered` The center of the map in the Remastered variant, coordinates are listed in the `X Y Z` format. This is only required if `hasremastered` is set to `true`
