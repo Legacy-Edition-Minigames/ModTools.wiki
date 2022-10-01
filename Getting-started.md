@@ -19,6 +19,7 @@ Each object has particles to indicate what it is, check the color of the item na
 To remove an object, use the `Remove` tool in your inventory, right click the block the object you want to remove is on
 
 For understanding the border objects, please read the [Border placing guide](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Placing-the-border)
+* *For your map to be able to load, **you must place the borders** or else it will fail to load*
 
 ***
 
