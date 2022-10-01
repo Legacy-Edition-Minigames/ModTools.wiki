@@ -6,7 +6,7 @@ For your map to successfully load, it must have its borders properly configured
 
 ***
 
-When placing the borders, you must keep in mind where they must be placed, the Positive border must be at the *most positive coordinates* of your border area you'd like, same goes for Negative, but for the *most negative coordinates* of the border
+The Positive border must be at the *most positive coordinates* of your border area you'd like, same goes for Negative, but for the *most negative coordinates* of the border
 * *If coordinates is confusing to you, it might be easier to think in the direction you're facing*
 * *The positive border is the top South-East corner, while the negative border is the bottom North-West corner*
 
