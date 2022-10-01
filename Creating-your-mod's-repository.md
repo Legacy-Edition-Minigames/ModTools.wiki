@@ -1,3 +1,5 @@
+**Before continuing, make sure that your map meets the [requirements to load properly](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Requirements-for-loading)**
+
 Download the [Mod Template](https://github.com/DBTDerpbox/Example-LEB-Mod) and extract the zip
 * *Click on [`⤓ Code`](https://github.com/DBTDerpbox/Example-LEB-Mod/archive/refs/heads/main.zip) at the top and download as zip.*
 
