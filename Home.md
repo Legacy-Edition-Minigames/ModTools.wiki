@@ -11,6 +11,8 @@ Welcome to the LEB-ModTools wiki!
 ***
 ## Helpful resources
 
+[Border object explanation](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Placing-the-border)
+
 [lebmod.json Documentation](https://github.com/DBTDerpbox/LEB-ModTools/wiki/lebmod.json)
 
 [List of built-in resource packs](https://github.com/DBTDerpbox/LEB-ModTools/wiki/List-of-built-in-resource-packs)
