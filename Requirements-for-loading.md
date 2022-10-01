@@ -1,5 +1,7 @@
 The following requirements must be met for your map to load properly
 
+***
+
 1. You must have 8 Central Spawns, and 8 Random Spawns
 * *If you are making a Large+ map, it must be 16 instead of 8*
 
