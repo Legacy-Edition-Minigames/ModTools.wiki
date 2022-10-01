@@ -2,8 +2,9 @@
 
 ***
 
-
 For your map to successfully load, it must have its borders properly configured
+
+***
 
 When placing the borders, you must keep in mind where they must be placed, the Positive border must be at the *most positive coordinates* of your border area you'd like, same goes for Negative, but for the *most negative coordinates* of the border
 * *If coordinates is confusing to you, it might be easier to think in the direction you're facing*
