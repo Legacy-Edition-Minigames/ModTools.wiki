@@ -11,7 +11,7 @@ The Positive border must be at the *most positive coordinates* of your border ar
 * *The positive border is the top South-East corner, while the negative border is the bottom North-West corner*
 
 The positive border goes at the top corner and the negative border must go to the bottom corner
-* *If the coordinates are not the most positive, jittering or being clipped out of the map at start can occur*
+* *If the coordinates are not the most positive or negative for respective borders, jittering or being clipped out of the map at start can occur*
 * *Do not place the negative border above the positive one, otherwise all players will die upon the match starting*
 
 ***
