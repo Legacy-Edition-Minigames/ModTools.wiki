@@ -4,7 +4,7 @@
 
 ***
 
-After compiling your `.lebmod` file, join the [Legacy Edition Minigames Discord server](https://example.com) and verify yourself in the `#verification` channel
+After compiling your `.lebmod` file, join the [Legacy Edition Minigames Discord server](https://discord.gg/eYnJaNBu7Q) and verify yourself in the `#verification` channel
 * *To properly verify, you must find the hidden phrase in the `#rules` channel first and enter it into `#verification`*
 
 Find the `ModTools Submissions` channel, and create a new post
