@@ -13,4 +13,4 @@ If the output file is a `.lebmod` file, you have successfully completed the step
 
 ***
 
-From this point, you may either install the lebmod to a LEB-ToolBox instance, or submit it to be added to the public server
+From this point, you may either install the lebmod to a LEB-ToolBox instance, or [submit it to be added to the public server](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Submitting-a-mod-to-the-public-server)
