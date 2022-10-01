@@ -1,7 +1,3 @@
-# **PLEASE help me word this better, i'm *really* bad at explaining this**
-
-***
-
 For your map to successfully load, it must have its borders properly configured
 
 ***
