@@ -12,7 +12,7 @@ Every possible option in lebmod.json and what it can do
 `version` Version of your mod, any string is accepted so any versioning system you want works
 
 `id` The internal ID of your mod, please make sure this is unique, two maps with the same ID will cause issues
-* *I suggest having a namespace for your mods, an example being `mynamespace.examplemod`*
+* *I suggest having a namespace for your mods, an example being `mynamespace.examplemod` as an id*
 
 `type` The type of mod the mod is, currently this can only be set to `map`
 
