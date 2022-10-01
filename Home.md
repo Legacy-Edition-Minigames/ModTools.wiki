@@ -6,7 +6,7 @@ Welcome to the LEB-ModTools wiki!
 * [Getting Started](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Getting-started)
 * [Creating your mod's repository](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Creating-your-mod's-repository)
 * [Compiling](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Compiling)
-
+* [Submitting a mod to the Public Server](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Submitting-a-mod-to-the-public-server)
 
 ***
 ## Helpful resources
