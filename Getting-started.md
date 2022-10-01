@@ -4,7 +4,7 @@ Please install the ModTools datapack to your world you'd like to turn into a bat
 
 (How to guide on installing datapacks here)
 
-**Before proceeding, MAKE SURE YOU ARE ON 1.18.2!! 1.17 or 1.19 will not work for this!**
+### **Before proceeding, MAKE SURE YOU ARE ON 1.18.2!! 1.17 or 1.19 will not work for this!**
 
 ***
 
