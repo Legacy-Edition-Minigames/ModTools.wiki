@@ -1,4 +1,4 @@
-## Note: submitted mods currently are only available via the Experimental Server (test.leb.derpbox.xyz) [This itself isn't the case, i'm working on it!]
+## Note: submitted mods currently are only available via the Experimental Server (test.leb.derpbox.xyz)
 
 **Before proceeding, please make sure you have completed the entire [Getting Started guide](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Getting-started)**
 
