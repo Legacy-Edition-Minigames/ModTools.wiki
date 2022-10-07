@@ -19,4 +19,4 @@ Welcome to the LEB-ModTools wiki!
 
 [List of built-in resource packs](https://github.com/DBTDerpbox/LEB-ModTools/wiki/List-of-built-in-resource-packs)
 
-If you need help with anything, you can join the [Legacy Edition Minigames Discord server](https://discord.gg/eYnJaNBu7Q) or ask for help on the [Issues page](https://github.com/DBTDerpbox/LEB-ModTools/issues)
+If you need help with anything, you can join the [Legacy Edition Minigames Discord server](https://discord.gg/5q2zz3EdYf) or ask for help on the [Issues page](https://github.com/DBTDerpbox/LEB-ModTools/issues)
