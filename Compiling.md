@@ -1,5 +1,5 @@
 
-Note: **If you struggle with installing using Python, you might find GitHub Actions easier**
+Note: **If you struggle with installing using [Python](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Compiling#using-python), you might find [GitHub Actions](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Compiling#using-python) easier**
 
 ***
 
