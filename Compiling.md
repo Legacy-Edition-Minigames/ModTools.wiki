@@ -9,7 +9,8 @@ Copy the `LEB-ModCompiler.py` file to your mod repository
 
 Run the `LEB-ModCompiler.py` program, if done successfully a new file should of been generated
 
-If the output file is a `.lebmod` file, you have successfully completed the steps!
+A new folder should be created named `output`, your `.lebmod` file should be in there
+* If the output file is a `.lebmod` file, you have successfully completed the steps!
 
 ***
 
