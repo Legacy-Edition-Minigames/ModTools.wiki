@@ -30,6 +30,7 @@ Clone your repository you made from the template to your pc using git
 * If you're on GitHub Desktop, click the dropdown at the left and select `Add`
 
 Open the repository in your file manager, delete the `src` folder in the GitHub repo and copy the `src` folder from the repository you set up earlier into the GitHub repo
+* *To open the repo in your file manager on GitHub Desktop, go to `Repository` -> `Show in your File Manager`*
 
 Create a commit and push it
 
