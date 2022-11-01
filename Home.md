@@ -19,4 +19,6 @@ Welcome to the LEB-ModTools wiki!
 
 [List of built-in resource packs](https://github.com/DBTDerpbox/LEB-ModTools/wiki/List-of-built-in-resource-packs)
 
+[Updating your mod from 1.18.2 to 1.19.2](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Updating-from-1.18.2-to-1.19.2)
+
 If you need help with anything, you can join the [Legacy Edition Minigames Discord server](https://discord.gg/5q2zz3EdYf) or ask for help on the [Issues page](https://github.com/DBTDerpbox/LEB-ModTools/issues)
