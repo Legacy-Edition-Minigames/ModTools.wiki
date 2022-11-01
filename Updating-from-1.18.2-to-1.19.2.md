@@ -7,3 +7,5 @@ Inside this file, you will need to make some changes to add compatibility, you c
 If that still doesnt work, you can use [Misode's dimension type generator](https://misode.github.io/dimension-type/) and change it from `1.18.2` to `1.19` at the top right
 
 From here, recompile your mod and you should be good!
+
+**Note: You can still build your world in 1.18.2! You just need to update the `dimension_type.json` file**
