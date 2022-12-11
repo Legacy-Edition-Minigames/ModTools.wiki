@@ -2,7 +2,7 @@ Welcome to the LEB-ModTools wiki!
 
 ***
 
-## [Getting Started](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Getting-started) (Recommended for beginners)
+## [Getting Started](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Getting-started)
 * [Getting Started](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Getting-started)
 * [Creating your mod's repository](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Creating-your-mod's-repository)
 * [Compiling](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Compiling)
