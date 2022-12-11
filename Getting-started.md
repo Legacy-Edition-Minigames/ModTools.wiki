@@ -3,7 +3,8 @@ This guide will help you get started with a basic map
 Please install the ModTools datapack to your world you'd like to turn into a battle map, you can find the pack at the [Releases Page](https://github.com/DBTDerpbox/LEB-ModTools/releases)
 * *If you don't know how to install a datapack, read [this guide](https://minecraft.fandom.com/wiki/Tutorials/Installing_a_data_pack)*
 
-### **Before proceeding, MAKE SURE YOU ARE ON 1.18.2!! 1.17 or 1.19 will not work for this!**
+### **Before proceeding, make sure you are on 1.18.2 or above!! 1.17 or below will not work for this!**
+* 1.20 Content will not work, please stick to 1.18-1.19 blocks and items.
 
 ***
 
