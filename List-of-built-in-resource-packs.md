@@ -26,3 +26,5 @@ If you want to download the packs, please see [LEB-Resources](https://github.com
 `festive` Christmas themed texture pack, used in the Festive map
 
 `fallout` Texture pack themed around the Fallout games, used in the Atomics, Libertalia, and Capitol maps
+
+`natural` Texture pack based on soft colors and lines, giving the world a more natural look
