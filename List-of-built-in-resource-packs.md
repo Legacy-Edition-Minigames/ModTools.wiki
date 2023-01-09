@@ -29,4 +29,4 @@ If you want to download the packs, please see [LEB-Resources](https://github.com
 
 `natural` Texture pack based on soft colors and lines, giving the world a more natural look
 
-`cartoon` Brighter, more cartoon-like style given to the world
+`cartoon` Brighter, more cartoon-like style given to the world's look and feel
