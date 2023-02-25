@@ -1,7 +1,7 @@
 **Before continuing, make sure that your map meets the [requirements to load properly](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Requirements-for-loading)**
 
-Download the [Mod Template](https://github.com/DBTDerpbox/Example-LEB-Mod) and extract the zip
-* *Click on [`⤓ Code`](https://github.com/DBTDerpbox/Example-LEB-Mod/archive/refs/heads/main.zip) at the top and download as zip.*
+Download the [Mod Template](https://github.com/Legacy-Edition-Minigames/Example-LEM-Mod) and extract the zip
+* *Click on [`⤓ Code`](https://github.com/Legacy-Edition-Minigames/Example-LEM-Mod/archive/refs/heads/main.zip) at the top and download as zip.*
 
 In Minecraft Save & Exit the world, and locate your world's folder
 * *Before closing the world, go to the center of the map and use the F3 menu to get your coordinates, you'll need them later!*
