@@ -1,5 +1,5 @@
 
-Note: **If you struggle with installing using [Python](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Compiling#using-python), you might find [GitHub Actions](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Compiling#using-github-actions) easier**
+Note: **If you struggle with installing using [Python](https://github.com/Legacy-Edition-Minigames/ModTools/wiki/Compiling#using-python), you might find [GitHub Actions](https://github.com/Legacy-Edition-Minigames/ModTools/wiki/Compiling#using-github-actions) easier**
 
 ***
 
@@ -7,8 +7,8 @@ Note: **If you struggle with installing using [Python](https://github.com/DBTDer
 
 **Before proceeding, you must install [Python](https://www.python.org/downloads/)**
 
-Download the [LEB-ModTools source code](https://github.com/DBTDerpbox/LEB-ModTools)
-* *Click on [`⤓ Code`](https://github.com/DBTDerpbox/LEB-ModTools/archive/refs/heads/main.zip) at the top and download as zip.*
+Download the [LEB-ModTools source code](https://github.com/Legacy-Edition-Minigames/ModTools)
+* *Click on [`⤓ Code`](https://github.com/Legacy-Edition-Minigames/ModTools/archive/refs/heads/main.zip) at the top and download as zip.*
 
 Copy the `LEB-ModCompiler.py` file to your mod repository
 
@@ -21,7 +21,7 @@ A new folder should be created named `output`, your compiled mod should be in th
 
 **Before proceeding, you must [create a GitHub account](https://github.com/signup)**
 
-Go to the [Mod Template](https://github.com/DBTDerpbox/Example-LEB-Mod) and select `Use this template`
+Go to the [Mod Template](https://github.com/Legacy-Edition-Minigames/Example-LEM-Mod) and select `Use this template`
 
 Use your preferred method of interacting with git
 * *If you don't know what i'm talking about, install [GitHub Desktop](https://desktop.github.com/)*
@@ -46,4 +46,4 @@ Extract the `Artifacts.zip` file, and your `.lebmod` file should be there!
 
 ***
 
-From this point, you may either install the lebmod to a LEB-ToolBox instance, or [submit it to be added to the public server](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Submitting-a-mod-to-the-public-server)
+From this point, you may either install the lebmod to a LEB-ToolBox instance, or [submit it to be added to the public server](https://github.com/Legacy-Edition-Minigames/ModTools/wiki/Submitting-a-mod-to-the-public-server)

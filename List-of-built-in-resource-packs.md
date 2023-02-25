@@ -1,6 +1,6 @@
 This is a list of available packs in the vanilla game
 
-If you want to download the packs, please see [LEB-Resources](https://github.com/DBTDerpbox/LEB-Resources/releases/tag/R26.3)!
+If you want to download the packs, please see [Minigame-Resources](https://github.com/Legacy-Edition-Minigames/Minigame-Resources/releases/tag/R26.3)!
 
 
 ***

@@ -1,4 +1,4 @@
-**Before continuing, make sure that your map meets the [requirements to load properly](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Requirements-for-loading)**
+**Before continuing, make sure that your map meets the [requirements to load properly](https://github.com/Legacy-Edition-Minigames/ModTools/wiki/Requirements-for-loading)**
 
 Download the [Mod Template](https://github.com/Legacy-Edition-Minigames/Example-LEM-Mod) and extract the zip
 * *Click on [`⤓ Code`](https://github.com/Legacy-Edition-Minigames/Example-LEM-Mod/archive/refs/heads/main.zip) at the top and download as zip.*
@@ -20,7 +20,7 @@ Open `lebmod.json` with your favorite text editor
 
 This file serves as your mod's settings file
 * *This guide does not cover everything about this file, just the things required to get your mod working*
-* *You can view full documentation of `lebmod.json` at [this page](https://github.com/DBTDerpbox/LEB-ModTools/wiki/lebmod.json)*
+* *You can view full documentation of `lebmod.json` at [this page](https://github.com/Legacy-Edition-Minigames/ModTools/wiki/lebmod.json)*
 
 Set your mod's name, description, and authors
 * *Authors is listed as the mod's credits in-game, so make sure to list everyone who worked on the mod!*
@@ -30,4 +30,4 @@ Make sure that you copy the center coordinates of your map into the `centercoord
 
 ***
 
-Next, you'll want to move onto [compiling](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Compiling)
+Next, you'll want to move onto [compiling](https://github.com/Legacy-Edition-Minigames/ModTools/wiki/Compiling)

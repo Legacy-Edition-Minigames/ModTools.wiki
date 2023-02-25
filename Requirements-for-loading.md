@@ -8,7 +8,7 @@ The following requirements must be met for your map to load properly
 * *You can place as many spawns as you want, just as long as it has 8 or more*
 * *If you are making a Large+ map, it must be 16 instead of 8*
 
-3. You must place your borders, see [this guide](https://github.com/DBTDerpbox/LEB-ModTools/wiki/Placing-the-border) for help with this
+3. You must place your borders, see [this guide](https://github.com/Legacy-Edition-Minigames/ModTools/wiki/Placing-the-border) for help with this
 
 4. The play area must be within a 10 chunk render distance of the center of the map
 * *The play area is everything within the border, the border itself must be within the 10 chunk render distance as well*
