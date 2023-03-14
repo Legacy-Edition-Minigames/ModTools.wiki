@@ -7,7 +7,7 @@ Note: **If you struggle with installing using [Python](https://github.com/Legacy
 
 **Before proceeding, you must install [Python](https://www.python.org/downloads/)**
 
-Download the [LEB-ModTools source code](https://github.com/Legacy-Edition-Minigames/ModTools)
+Download the [ModTools source code](https://github.com/Legacy-Edition-Minigames/ModTools)
 * *Click on [`⤓ Code`](https://github.com/Legacy-Edition-Minigames/ModTools/archive/refs/heads/main.zip) at the top and download as zip.*
 
 Copy the `LEB-ModCompiler.py` file to your mod repository
