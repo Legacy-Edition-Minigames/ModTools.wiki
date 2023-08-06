@@ -1,8 +1,10 @@
-## Note: submitted mods currently are only available via the Experimental Server (test.leb.derpbox.xyz)
+## Note: submitted mods currently are only available via the Experimental Server (test.legacyminigames.xyz)
 
 **Before proceeding, please make sure you have completed the entire [Getting Started guide](https://github.com/Legacy-Edition-Minigames/ModTools/wiki/Getting-started)**
 
 ***
+
+# Note: Submissions are on hold currently as we work on changes to submissions. Don't expect your mod to be accepted soon if you submit it right now.
 
 After compiling your `.lebmod` file, join the [Legacy Edition Minigames Discord server](https://discord.gg/5q2zz3EdYf) and verify yourself in the `#verification` channel
 * *To properly verify, you must find the hidden phrase in the `#rules` channel first and enter it into `#verification`*
