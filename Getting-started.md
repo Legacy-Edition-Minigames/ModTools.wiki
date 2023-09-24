@@ -4,7 +4,6 @@ Please install the ModTools datapack to your world you'd like to turn into a bat
 * *If you don't know how to install a datapack, read [this guide](https://minecraft.fandom.com/wiki/Tutorials/Installing_a_data_pack)*
 
 ### **Before proceeding, make sure you are on 1.18.2 or above!! 1.17 or below will not work for this!**
-* 1.20 Content will not work, please stick to 1.18-1.19 blocks and items.
 
 ***
 
