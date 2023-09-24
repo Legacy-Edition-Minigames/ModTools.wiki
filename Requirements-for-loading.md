@@ -2,7 +2,7 @@ The following requirements must be met for your map to load properly
 
 ***
 
-1. Your world must be a 1.18.2-1.19.4 world, 1.17 will not work
+1. Your world must be a 1.18.2-1.20.1 world, 1.17 will not work
 
 2. You must have at least 8 Central Spawns, and at least 8 Random Spawns
 * *You can place as many spawns as you want, just as long as it has 8 or more*
