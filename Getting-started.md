@@ -1,7 +1,7 @@
 This guide will help you get started with a basic map
 
 Please install the ModTools datapack to your world you'd like to turn into a battle map, you can find the pack at the [Releases Page](https://github.com/Legacy-Edition-Minigames/ModTools/releases)
-* *If you don't know how to install a datapack, read [this guide](https://minecraft.fandom.com/wiki/Tutorials/Installing_a_data_pack)*
+* *If you don't know how to install a datapack, read [this guide](https://minecraft.wiki/w/Tutorials/Installing_a_data_pack)*
 
 ### **Before proceeding, make sure you are on 1.18.2 or above!! 1.17 or below will not work for this!**
 
