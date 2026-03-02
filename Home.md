@@ -1,3 +1,6 @@
+# IMPORTANT!!!
+## This wiki is deprecated, please see the new [documentation!](https://docs.legacyminigames.net/en/latest/modtools/landing.html)
+
 Welcome to the LEB-ModTools wiki!
 
 ***
